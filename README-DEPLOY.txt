@@ -1,0 +1,5 @@
+MILLER & NAVARRO — ORIGINAL FIRST BATCH FUNNEL
+Exported Dec 30, 2026 (Pacific). The current public deployment is v6, which is the v5 design with the previously approved signup routing change. All files from the deployed source are copied unchanged. Source commit 20f7270eb8a9af9a5360572316ddb4181ba3ee0f.
+Host index.html, style.css, app.js and assets/ together at the domain root. No Node, npm, build, backend, database or API keys needed. Deploy the root of this archive, not the surrounding folder. All paths are root-relative. Uses system font stacks (Georgia, Times New Roman, Arial/Helvetica); no font files or remote font dependency. Keep every asset, including unused historical bundled imagery, for byte-identical static publication.
+All signup links already point to https://tallow-balm-waitlist.kadevra.chatgpt.site; that site's real signup system remains separate. No local email collection or checkout. No DNS, forwarding or live site changes were made. The existing HTML robots directive noindex,nofollow is preserved exactly.
+To preview locally, extract the archive and run python3 -m http.server 8080 in the extracted folder, then open http://localhost:8080.
